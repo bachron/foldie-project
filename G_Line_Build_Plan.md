@@ -52,6 +52,17 @@ Corrected 18 Nov: the Silverrock quote is the fork **and rear triangle**, not a 
 | Cassette, chain | 12-speed XDR, 10-36T (owner, 20 Nov) | None researched | Gearing analysis below |
 | Chain tensioner | Modified Union Jack | None | Keep: stops the chain falling off when folded |
 
+### EliLee X310 24mm on the Juin BSA24 BB (checked 29 Nov 2026)
+
+**Result: likely to work on paper, not confirmed.** No source found names the G Line or the Juin BB with this crank.
+
+- **Spindle:** the X310 24mm uses a 24mm titanium spindle, 94mm long, sold for Shimano-style 24mm bottom brackets ([Off The Front](https://www.offthefront.cc/blogs/news/elilee-x310-vs-x260-carbon-crankset)).
+- **Width rule:** installed BB width (outer face to outer face, including any spacers on the frame) must be **93.5mm or less**. Added spacers = 93.5 minus that width ([installation guide at LightCarbon](https://www.lightcarbon.com/xxe-carbon-crank-set-installation-instructions_n79)). The titanium version also needs its special nylon washer under the drive-side arm. Tightening torque in the guide: 40-45Nm.
+- **G Line shell:** 68mm, per one eBay seller's search snippet only. A normal 68mm external 24mm BB is about 90mm wide (est.), which would leave about 3.5mm of spacers.
+- **Juin BB:** no specs found. Confirm both bearings are 24mm (not GXP 24/22) and measure the installed width with calipers, cranks off.
+- **Also check:** chainline (X310 44.5mm; Juin crank's not recorded), ring and arm clearance to the frame, shifting on all 12 cogs, and the fold. Q-factor is 151.5mm; the Juin crank's is not recorded.
+- **Spider:** sold separately. Match its bolt pattern to the ring.
+
 ### Gearing: 54T chainring x 10-36T cassette (analysed 20 Nov, updated 21 Nov 2026)
 Owner confirmed (21 Nov): 54T chainring with the 10-36T 12-speed cassette is the final choice. Tyres: now Schwalbe G-One 54-406, future Continental Contact Urban 40-45-406 (owner, 21 Nov). Rolling circumference is not published for every size: the Cateye table lists 40-406 at 1,490 mm, 47-406 at 1,515 mm and 50-406 at 1,565 mm and has no 54-406 row. I used about 1,590 mm for the 54-406 (extrapolated, estimate) and about 1,505 mm for a 42-406 (interpolated, estimate); both are good to roughly 1 percent. Cogs assumed to be 10-11-12-13-15-17-19-21-24-28-32-36 (SRAM XG-1270 10-36T layout).
 
