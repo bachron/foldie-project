@@ -80,7 +80,9 @@ Interface: sellers call it Easton / CINCH direct mount (Ti-Parts: "Elilee 13T").
 |---|---|---|---|---|
 | [Wolf Tooth Cinch](https://www.wolftoothcomponents.com/products/direct-mount-chainrings-for-easton-cinch) | 129g | US$89.95, in stock | Yes | Offset not shown |
 | [PassQuest AXS Aero Cinch](https://www.offthefront.cc/products/pass-quest-aero-direct-mount-chainring-sram-axs-easton-cinch) | 144g | £64.99, UK stock | 12/13-speed | 3mm inboard offset |
-| [Garbaruk Cinch](https://global.garbaruk.com/shop/dm-chainring-for-easton-cinch-840) | not given per size (page shows 79g) | US$78.20, made to order 7-14 days | Page lists Flattop **13-speed** only; do not assume 12-speed | 4.5mm offset at 46T round |
+| [Garbaruk Cinch](https://global.garbaruk.com/shop/dm-chainring-for-easton-cinch-840) | not shown for 46T (page shows 79g with 34T loaded) | US$78.20 | **12-speed road Flattop not listed** (lists Flattop 13-speed) | 34-50T, round or oval; offset at 46T 4.5mm round, 5mm oval; lists Easton EA90 / EC90 SL cranks only; showed "Not Available For Sale" on 29 Nov (US view) |
+
+Garbaruk [direct mount category](https://global.garbaruk.com/shop/category/1x-chainrings-direct-mount-6) (both pages, 29 Nov): no EliLee ring listed; Easton Cinch is the candidate. There is also a Race Face Cinch **MTB** ring (US$68), not checked.
 
 Easton's own: the Flattop ring page lists 36-44T only; a retailer's Easton 46T says not Flattop compatible.
 
