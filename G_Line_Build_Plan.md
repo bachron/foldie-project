@@ -127,6 +127,19 @@ Weights and EUR prices read with each size selected; stock changes. Add the spid
 - **130 BCD:** no EliLee or Cinch 130 BCD spider was found in one search, so there is no confirmed way to mount it on the X310.
 - Spider with 110 BCD: EliLee carbon 32g, alloy 51g (listing figure).
 
+#### Alugear 46T (checked 29 Nov 2026)
+
+All narrow-wide 1x, 7075-T6. Weights are Alugear's figures. **Alugear does not name EliLee**; its Cinch rings list Easton EC90 SL and EA90 cranks. They are expected to fit because sellers describe EliLee as Easton / CINCH: confirm first. All four list 12-speed SRAM Flattop.
+
+| Ring | 46T weight | Price shown | Notes |
+|---|---|---|---|
+| [Round, Easton Cinch direct](https://alugear.com/products/round-for-easton-cinch-road-gravel) | 106g | US$74 sale (was US$87) | 3mm offset; 47mm chainline stated (not checked on EliLee) |
+| [Oval, Easton Cinch direct](https://alugear.com/products/oval-for-easton-cinch-road-gravel) | 105g | US$74 sale (was US$87) | 3mm offset |
+| [Round, 110 BCD 5-bolt](https://alugear.com/products/round-for-110-bcd-5b-road-gravel) | 83g | from US$69 sale (46T price not confirmed) | +32g carbon or +51g alloy spider |
+| [Round, 110 BCD 4-bolt Shimano asymmetric 12sp](https://alugear.com/products/round-1-speed-for-12sp-110-bcd-4b-shimano-asymmetric-road) | 94g | US$84 sale (was US$98) | needs 4-bolt spider |
+
+- **Advice updated:** the Alugear round Cinch replaces the Wolf Tooth as the direct mount pick (106g vs 129g, lower price seen, 12-speed Flattop stated), subject to interface and chainline checks.
+
 - 4-bolt and 5-bolt rings do not interchange. Extralite 110 BCD 46T (64g, in `C_Line_Parts_List.md`): bolt pattern and Flattop support not recorded.
 - **Advice: Wolf Tooth direct mount** (one part, in stock, Flattop stated), after confirming interface and chainline.
 
