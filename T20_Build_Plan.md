@@ -77,15 +77,19 @@ Weights are arms + spindle, 170mm where published.
 
 | Option | Weight | Chainring interface | Price | Notes |
 |---|---|---|---|---|
-| THM Clavicula M3 | **293-302g** | Proprietary THM spider | ~€641+ (2017 list) | Only crank lighter than the Doon, by ~40g. ⚠️ Proprietary spider; 54T availability unverified |
-| ✅ **Praxis Doon** | **~335-342g/pair** | 110 BCD via Lightworks spider | — | **Chosen. 2nd lightest tracked, best value by far** |
+| THM Clavicula M3 | **293-302g** | Proprietary THM spider | ~€641+ (2017 list) | Lighter than the Doon by ~40g. ⚠️ Proprietary spider; 54T availability unverified |
+| EliLee X260 | 255g at 160mm (claimed) | Spider / DM | US$700-786 | Carbon DUB spindle |
+| EliLee X310 24mm / DUB | ~310g (claimed) | Spider / DM | US$275 sale-406+ | 24mm Ti or DUB spindle |
+| EliLee X310 XC-MTB | 325g (claimed) | Spider / DM | Not confirmed | Q 162mm |
+| EliLee X320 (older) | 320-345g | Spider / DM | Not confirmed | Replaced by X310 |
+| ✅ **Praxis Doon** | **~335-342g/pair** | 110 BCD via Lightworks spider | — | **Chosen** |
 | e*thirteen XCX Race Carbon | <360g (no ring) | ⚠️ Direct mount only | — | ❌ e13 UL rings are MTB sizes (~30-38T) — **no 54T** |
 | Cane Creek eeWings All-Road `[8.3kg ref]` | 395-400g | DM (8-bolt) / spider | **US$1,099.99 (~S$1,430)** | Titanium, 10-yr warranty. 60g heavier than the Doon for ~S$1,430 |
 | Praxis Zayante Carbon / Carbon-S | 408g (172.5mm) | 110 BCD spider | — | Same family, heavier arms |
 | Praxis Lyft (MTB) | 420g (170mm) | Direct mount | — | Heaviest Praxis carbon |
 | Rotor Aldhu 3D+ | 348g arms + 96g axle = **~444g** | DM spidering or 110 spider | — | Modular, 150-175mm arms. ✅ Its 1x DM spidering does reach **54T** |
 
-⚠️ **Verdict: don't change the crank.** The Doon is second-lightest of everything researched. Only THM beats it — ~40g, at several times the price, with a proprietary spider that would force abandoning the 36g Lightworks spider for a THM 54T ring that may not exist. Everything else is heavier.
+⚠️ **Verdict (updated 29 Nov 2026):** the Doon is no longer second-lightest. On claimed weights the EliLee X260 (255g at 160mm), THM (293-302g), X310 (~310g) and X310 XC-MTB (325g) are lighter. The X310 saves only ~25-32g on the arms before spider differences, and needs its own spider. The Doon is still the pick on record. EliLee model differences: see `T20_Build_Options.md`.
 
 *Naming correction: the brand is **Cane Creek**, not "Crane Creek".*
 

@@ -65,8 +65,13 @@ Weights are **arms + spindle**, 170mm where published.
 
 | Option | Weight | Spindle | Chainring interface | Price | Notes |
 |---|---|---|---|---|---|
-| **THM Clavicula M3** | **293-302g** | 30mm | Proprietary THM spider | ~€641+ (2017 list; expect far higher now) | **Only crank lighter than your Doon**, by ~40g. ⚠️ Proprietary spider — you'd abandon the Lightworks spider, and THM 54T availability is **unverified** |
-| ✅ **Praxis Doon** | **~335-342g/pair** | Alloy M30-THRU | 110 BCD via Lightworks spider | — | **Chosen. 2nd lightest of everything tracked and by far the best value** |
+| **EliLee X260** | **255g at 160mm** (170mm not published) | 28.99mm carbon (DUB) | Spider / DM | US$700 (Underdogs); US$786 (Ti-Parts, sold out) | Does not take M30. 160-175mm (Underdogs lists from 155) |
+| **THM Clavicula M3** | **293-302g** | 30mm | Proprietary THM spider | ~€641+ (2017 list; expect far higher now) | Lighter than your Doon by ~40g. ⚠️ Proprietary spider — you'd abandon the Lightworks spider, and THM 54T availability is **unverified** |
+| **EliLee X310 24mm** | ~310g | 24mm titanium | Spider / DM | US$275 sale (CycleGears, sold out); from US$406 (Ti-Parts); ~S$550 SG (Oct, snippet) | Does not take M30; may suit the G Line's current BSA24 BB (unconfirmed) |
+| **EliLee X310 DUB** | ~310g | 28.99mm alloy | Spider / DM | US$275 sale (CycleGears, sold out); ~S$450 SG (Oct, snippet) | Needs DUB BB |
+| **EliLee X310 XC-MTB** | 325g | 28.99mm alloy | Spider / DM | Not confirmed | MTB width, Q 162mm |
+| **EliLee X320** (older) | 320g (28mm axle, forum); 345g at 170mm (shop post) | 28mm + 30mm/DUB shims, or 24mm Ti | Spider / DM | Not confirmed | Replaced by the X310 |
+| ✅ **Praxis Doon** | **~335-342g/pair** | Alloy M30-THRU | 110 BCD via Lightworks spider | — | **Chosen** |
 | **e*thirteen XCX Race Carbon** | **<360g** (no ring); ~398g w/ 38T | 30mm (BSA/T47/PF30/BB86/BB30) | ⚠️ **Direct mount only** — e13 UL rings | — | ❌ **Rules itself out: e13's UL DM rings are MTB sizes (~30-38T). No 54T, no 110 BCD spider option** |
 | **Cane Creek eeWings All-Road** `[8.3kg ref]` | **395-400g** | 30mm **titanium** | Direct mount (8-bolt) / spider versions | **US$1,099.99 (~S$1,430)** | Titanium, 10-yr warranty, 20-30% stiffer than carbon. **60g heavier than your Doon for ~S$1,430** |
 | **Praxis Zayante Carbon** | 408g (172.5mm) | M30 (30/28mm) | 110 BCD spider | — | Carbon arms, same family. Heavier than the Doon |
@@ -74,13 +79,30 @@ Weights are **arms + spindle**, 170mm where published.
 | **Praxis Lyft (MTB)** | 420g (170mm) | M30-THRU | Direct mount | — | MTB-oriented, heaviest Praxis carbon |
 | **Rotor Aldhu 3D+** | 348g arms + **96g axle = ~444g** | 30mm | **DM "spidering"**, or 110 BCD spider | — | 7075 alloy, modular, huge arm-length range (150-175mm). ✅ **Its 1x DM spidering does go to 54T** — the only DM system here that can hit your gearing |
 
-### ⚠️ Verdict: don't change the crank
+### EliLee carbon cranks (researched 29 Nov 2026)
 
-Your **Praxis Doon at ~335-342g is second-lightest of everything researched**, and the only crank that beats it is THM — by ~40g, at several times the price, with a proprietary spider that would force you to abandon the Lightworks 36g spider and find a THM-compatible 54T ring that may not exist.
+Rows are in the table above. Weights are claimed, arms + spindle, **no spider or ring**, unless noted. Not rechecked on a scale or on a G Line.
 
-Everything else is **heavier**: e*thirteen (~360g and can't do 54T at all), eeWings (~400g for ~S$1,430), Zayante (408g), Lyft (420g), Rotor Aldhu (~444g with axle).
+| Model | What is different | Spindle | Q / chainline |
+|---|---|---|---|
+| X320 | Older model; the X310 replaces it. Buy only used or old stock | 28mm own axle with DUB or 30mm shims, or 24mm Ti | not checked |
+| X310 24mm | Current road model, titanium spindle | 24mm Ti, 94mm long | 151.5 / 44.5mm |
+| X310 DUB | Same arms, alloy spindle | 28.99mm alloy, 93.5mm long | 149 / 44.5mm |
+| X310 XC-MTB | Wider MTB version | 28.99mm alloy | 162 / 49.5mm |
+| X260 (X-Novanta Gen2) | Carbon spindle built into the left arm; lightest and dearest | 28.99mm carbon, DUB only | 149 / 44.5mm |
 
-**No action needed here.** The crank is the one part of this build that is already optimal.
+A "X310 Team" version is also sold (CycleGears, US$275 listed); the page does not say how it differs.
+
+- **Spider:** all need a spider or direct-mount ring. Sellers describe the interface as Easton/CINCH direct mount (Ti-Parts calls it "Elilee 13T"). CycleGears lists 110 BCD **4-bolt** spiders; Underdogs lists 4- and 5-bolt for the X260. Check against the ring before buying. The Praxis/Lightworks spider choice does not carry over.
+- **With spider (CycleGears, X310):** 357g DUB, 377g Ti. The 20g gap is not explained (both are 310g bare).
+- **BB:** the 24mm Ti version may run on the Juin BSA24 bottom bracket already on the G Line. **Not confirmed**: check spindle fit, spacers and preload with Juin or the seller. DUB versions need a DUB BB.
+- **G Line fit:** no source confirms it. A SG Carousell seller claims "Brompton A/C/P/T" fit (snippet, Oct 2026), which does not name the G Line.
+- **Owner reports:** a Weight Weenies buyer said the X310 they ordered arrived stamped X320 (search snippet). Cyclists Hub had a main bolt come loose after under-tightening (torque 40-50 Nm).
+- Sources: [CycleGears X310](https://cyclegears.net/products/elilee-xxe-carbon-crankarm), [Ti-Parts X310](https://tipartstitanium.com/products/elilee-x310-carbon-crankarms-shimano-24-sram-dub-srm-xcadey), [Ti-Parts X260](https://tipartstitanium.com/products/elilee-x260-x-novanta-carbon-crankarms-shimano-24-sram-dub-srm-xcadey), [Underdogs X260](https://underdogscycling.cc/products/elilee-x260-carbon-crankset), [Off The Front X310 vs X260](https://www.offthefront.cc/blogs/news/elilee-x310-vs-x260-carbon-crankset), [Weight Weenies thread](https://weightweenies.starbike.com/forum/viewtopic.php?t=170418), [Cyclists Hub review](https://www.cyclistshub.com/elilee-x310-cranks-review/).
+
+### ⚠️ Verdict
+
+**Verdict (updated 29 Nov 2026):** the Doon is no longer second-lightest. On claimed weights the EliLee X260 (255g at 160mm), THM (293-302g), X310 (~310g) and X310 XC-MTB (325g) are lighter. The X310 saves only ~25-32g on the arms before spider differences, and needs its own spider. The Doon is still the pick on record.
 
 *Naming correction: the doc previously said "Crane Creek" — the brand is **Cane Creek**.*
 
