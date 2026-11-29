@@ -80,7 +80,7 @@ Interface: sellers call it Easton / CINCH direct mount (Ti-Parts: "Elilee 13T").
 |---|---|---|---|---|
 | [Wolf Tooth Cinch](https://www.wolftoothcomponents.com/products/direct-mount-chainrings-for-easton-cinch) | 129g | US$89.95, in stock | Yes | Offset not shown |
 | [PassQuest AXS Aero Cinch](https://www.offthefront.cc/products/pass-quest-aero-direct-mount-chainring-sram-axs-easton-cinch) | 144g | £64.99, UK stock | 12/13-speed | 3mm inboard offset |
-| [Garbaruk Cinch](https://global.garbaruk.com/shop/dm-chainring-for-easton-cinch-840) | not shown for 46T (page shows 79g with 34T loaded) | US$78.20 | **12-speed road Flattop not listed** (lists Flattop 13-speed) | 34-50T, round or oval; offset at 46T 4.5mm round, 5mm oval; lists Easton EA90 / EC90 SL cranks only; showed "Not Available For Sale" on 29 Nov (US view) |
+| [Garbaruk Cinch](https://global.garbaruk.com/shop/dm-chainring-for-easton-cinch-840) | 115g round, 119g oval | US$78.20 | **12-speed road Flattop not listed** (lists Flattop 13-speed) | 34-50T, round or oval; offset at 46T 4.5mm round, 5mm oval; lists Easton EA90 / EC90 SL cranks only; see the Garbaruk table below |
 
 Garbaruk [direct mount category](https://global.garbaruk.com/shop/category/1x-chainrings-direct-mount-6) (both pages, 29 Nov): no EliLee ring listed; Easton Cinch is the candidate. There is also a Race Face Cinch **MTB** ring (US$68), not checked.
 
@@ -92,7 +92,7 @@ Easton's own: the Flattop ring page lists 36-44T only; a retailer's Easton 46T s
 |---|---|---|---|
 | [EliLee carbon spider, 4-bolt or 5-bolt](https://www.offthefront.cc/products/elilee-carbon-spider-4-bolt-110-bcd) | 32g | £170, UK stock | 7.6mm chainline offset |
 | EliLee alloy spider | 51g (eBay listing) | ~US$48-50 | Listing snippets only; bolt count per listing |
-| [Garbaruk 110 BCD 5-bolt ring](https://global.garbaruk.com/shop/110-bcd-5-bolt-chainring-814) | 46T weight not given (page shows 38g) | US$66.30, 10 left | Flattop 12/13-speed listed; 46T offered |
+| [Garbaruk 110 BCD 5-bolt ring](https://global.garbaruk.com/shop/110-bcd-5-bolt-chainring-814) | 46T 85g round, 87g oval | US$66.30, 10 left | Flattop 12/13-speed listed; 46T offered |
 | [PassQuest 110 BCD 4-bolt AXS ring](https://pq-bike.com/products/shimano-x110-bcd-4-bolt-aero-round-aero-narrow-wide-chainring-%E7%9A%84%E5%89%AF%E6%9C%AC) | 116g | page shows US$6, looks like a placeholder | Shimano asymmetric 4-bolt; AXS 12/13-speed |
 
 **Garbaruk [spider-mount rings](https://global.garbaruk.com/shop/category/1x-chainrings-spider-mount-7) (checked 29 Nov).** These are rings; no Garbaruk crank spider was seen. All below offer 46T. The pages read "Not Available For Sale" with no size selected.
@@ -104,6 +104,28 @@ Easton's own: the Flattop ring page lists 36-44T only; a retailer's Easton 46T s
 | [For Shimano GRX](https://global.garbaruk.com/shop/garbaruk-chainring-for-shimano-grx-843) | GRX cranks; BCD not stated | "Flattop", speed not stated | US$77.35 |
 | [For Ultegra 8000](https://global.garbaruk.com/shop/garbaruk-chainring-for-shimano-ultegra-8000-849) | 110 BCD 4-bolt asymmetric | Flattop 13-speed only | US$112.20-114.75 |
 | [For Dura-Ace 9200](https://global.garbaruk.com/shop/110bcd-for-shimano-dura-ace-9200-815) | BCD not stated | Flattop 13-speed only | US$135.15 |
+
+#### Garbaruk chainring table: 46T and 50T (read from garbaruk.com, 29 Nov 2026)
+
+Weights and EUR prices read with each size selected; stock changes. Add the spider's weight to the 5-bolt rings.
+
+| Mount | Ring | Weight | Price | Stock seen | 12-speed road Flattop |
+|---|---|---|---|---|---|
+| [Easton Cinch direct](https://www.garbaruk.com/shop/dm-chainring-for-easton-cinch-840) | 46T round | 115g | €77.35 | 2 left | **Not listed** (13-speed only) |
+| Easton Cinch direct | 46T oval | 119g | €77.35 | Made to order, 7-14 days | Not listed |
+| Easton Cinch direct | 50T round | 132g | €82.45 | Made to order | Not listed |
+| Easton Cinch direct | 50T oval | 128g | €82.45 | Made to order | Not listed |
+| [110 BCD 5-bolt](https://www.garbaruk.com/shop/110-bcd-5-bolt-chainring-814) | 46T round | 85g | €64.60 | Made to order | **Listed** |
+| 110 BCD 5-bolt | 46T oval | 87g | €64.60 | Made to order | Listed |
+| 110 BCD 5-bolt | 50T round | 105g | €69.70 | 1 left | Listed |
+| 110 BCD 5-bolt | 50T oval | 113g | €69.70 | Made to order | Listed |
+| [130 BCD 5-bolt](https://www.garbaruk.com/shop/130-bcd-5-bolt-chainring-818) | 46T round | 70g | €62.05 | 1 left | **Not listed** (13-speed only) |
+| 130 BCD 5-bolt | 46T oval | not shown | €62.05 | 1 left | Not listed |
+| 130 BCD 5-bolt | 50T round | 93g | €67.15 | 2 left | Not listed |
+| 130 BCD 5-bolt | 50T oval | 90g | €67.15 | Made to order | Not listed |
+
+- **130 BCD:** no EliLee or Cinch 130 BCD spider was found in one search, so there is no confirmed way to mount it on the X310.
+- Spider with 110 BCD: EliLee carbon 32g, alloy 51g (listing figure).
 
 - 4-bolt and 5-bolt rings do not interchange. Extralite 110 BCD 46T (64g, in `C_Line_Parts_List.md`): bolt pattern and Flattop support not recorded.
 - **Advice: Wolf Tooth direct mount** (one part, in stock, Flattop stated), after confirming interface and chainline.
