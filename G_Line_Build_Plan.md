@@ -140,6 +140,10 @@ All narrow-wide 1x, 7075-T6. Weights are Alugear's figures. **Alugear does not n
 
 - **Advice updated:** the Alugear round Cinch replaces the Wolf Tooth as the direct mount pick (106g vs 129g, lower price seen, 12-speed Flattop stated), subject to interface and chainline checks.
 
+#### Interface evidence: owner video (read 29 Nov 2026)
+
+[Slayer of Grams, "Elilee X310 (revisit) w/ Garbaruk"](https://www.youtube.com/watch?v=g4ylBR9R7zE) (27 Apr 2025; auto captions read, video not watched). The owner says the X310 uses the normal Easton / Race Face interface, and runs a Garbaruk direct mount ring on it as the final setup; the description links Garbaruk's [Easton Cinch ring](https://www.garbaruk.com/shop/dm-chainring-for-easton-cinch-840). Tooth count reads as 44T: ring 112.6g, crank with ring 423.2g, Q 151.5mm. He notes the straight arms may affect heel clearance. **Supports the mount fit only.** Not shown by the captions: chainline, 12-speed Flattop use, 46T, BB, G Line fit, or any Alugear ring.
+
 - 4-bolt and 5-bolt rings do not interchange. Extralite 110 BCD 46T (64g, in `C_Line_Parts_List.md`): bolt pattern and Flattop support not recorded.
 - **Advice: Wolf Tooth direct mount** (one part, in stock, Flattop stated), after confirming interface and chainline.
 
