@@ -46,7 +46,7 @@ Corrected 18 Nov: the Silverrock quote is the fork **and rear triangle**, not a 
 
 | Part | Current | Candidates | Status |
 |---|---|---|---|
-| Crank + chainring | Juin 54T, ~480-600g (est.) | Praxis Doon 335-342g + Lightworks spider 36g + Lightworks ring ~56-79g (T20 pick) | Open. Doon is M30; needs the M30 BB below. Saves ~150-250g. Price not researched for this bike |
+| Crank + chainring | Juin 54T, ~480-600g (est.). **Ring size open: 54T or 46T** (see below) | Praxis Doon 335-342g + Lightworks spider 36g + Lightworks ring ~56-79g (T20 pick) | Open. Doon is M30; needs the M30 BB below. Saves ~150-250g. Price not researched for this bike |
 | Bottom bracket | Juin BSA24 ceramic | BBInfinite Ceramitech M30, 80g, ~US$175 (est.) | Only if the crank changes |
 | Rear derailleur + shifter | SRAM Force (AXS per chat), shifter/battery unconfirmed | None | T20 picks (Shimano XT M8100) do not fit XDR. Keep |
 | Cassette, chain | 12-speed XDR, 10-36T (owner, 20 Nov) | None researched | Gearing analysis below |
@@ -64,8 +64,24 @@ Corrected 18 Nov: the Silverrock quote is the fork **and rear triangle**, not a 
 - **Spider:** sold separately. Match its bolt pattern to the ring.
 - **BBInfinite option (checked 29 Nov, only needed if the Juin BB fails the checks or is being replaced):** [BSA English Shimano Road](https://www.bbinfinite.com/products/bsa-threaded-cups-shimano-road-bottom-brackets), 68mm shell, 24mm spindle, 6805 bearings. Ceramitech 89g, WS2 88g, ABEC-7 steel 91g. Page shows US$220, all sold out. The maker lists Shimano HollowTech road cranks and does not name EliLee; installed width not published. SG: [16B ceramic](https://www.16bcycle.com/collections/bbinfinite/products/bbinfinite-bb24-ceramic-bottom-bracket) US$213 as displayed and [16B steel](https://www.16bcycle.com/collections/bbinfinite/products/bbinfinite-abec-7-24mm-bottom-bracket) US$158, both unavailable (S$269 / S$199 on 25 Oct); [Bike Stop](https://bikestop.com.sg/products/bbinfinite-bottom-bracket-bsa-english-threaded-ceramictech) 24mm S$399, out of stock. Do not buy the GXP (24/22mm), MTB 73mm, DUB or M30 versions for this crank.
 
+### Chainring decision: 54T or 46T (open, 29 Nov 2026)
+
+On the fitted 42-406 tyres with the 10-36T cassette. Wheel size is estimated.
+
+| | 54T (stay) | 46T |
+|---|---|---|
+| Easiest gear (gear inches) | 28 | 24 (about 15% easier) |
+| Hardest gear (gear inches) | 102 | 87 |
+| km/h at 90 rpm, top gear | 44 | 37 |
+| About 25 km/h at 90 rpm | near the 17T cog | on the 15T cog |
+| Cost and work | None | New ring, possibly spider or crank, plus setup |
+
+- **Advice given: 46T**, especially when carrying a child, on ramps and bridges, or if the 36T cog gets used often. Stay at 54T if mostly solo on flat roads and the 10T / 11T cogs get used often.
+- 48T and 44T were also compared; the owner narrowed it to 54T or 46T.
+- Before buying a 46T: find the Juin ring's mount and bolt pattern; match the chain (SRAM Flattop if fitted); check chain length, tensioner, chainline, frame clearance, shifting and the fold.
+
 ### Gearing: 54T chainring x 10-36T cassette (analysed 20 Nov, updated 21 Nov 2026)
-Owner confirmed (21 Nov): 54T chainring with the 10-36T 12-speed cassette is the final choice. **Tyres: Continental Contact Urban 42-406 are fitted (owner, 29 Nov 2026), so the 42-406 columns are the current ones.** The 54-406 columns are for the old Schwalbe G-One. Rolling circumference is not published for every size: the Cateye table lists 40-406 at 1,490 mm, 47-406 at 1,515 mm and 50-406 at 1,565 mm and has no 54-406 row. I used about 1,590 mm for the 54-406 (extrapolated, estimate) and about 1,505 mm for a 42-406 (interpolated, estimate); both are good to roughly 1 percent. Cogs assumed to be 10-11-12-13-15-17-19-21-24-28-32-36 (SRAM XG-1270 10-36T layout).
+**Chainring reopened (owner, 29 Nov 2026): 54T or 46T, to be decided** (replaces the 21 Nov choice of 54T as final). The 10-36T 12-speed cassette stays. **Tyres: Continental Contact Urban 42-406 are fitted (owner, 29 Nov 2026), so the 42-406 columns are the current ones.** The 54-406 columns are for the old Schwalbe G-One. Rolling circumference is not published for every size: the Cateye table lists 40-406 at 1,490 mm, 47-406 at 1,515 mm and 50-406 at 1,565 mm and has no 54-406 row. I used about 1,590 mm for the 54-406 (extrapolated, estimate) and about 1,505 mm for a 42-406 (interpolated, estimate); both are good to roughly 1 percent. Cogs assumed to be 10-11-12-13-15-17-19-21-24-28-32-36 (SRAM XG-1270 10-36T layout).
 
 | Cog | Gear inches old (54-406) | Gear inches now (42-406) | km/h at 90 rpm old | km/h at 90 rpm now |
 |---|---|---|---|---|
