@@ -70,6 +70,32 @@ Corrected 18 Nov: the Silverrock quote is the fork **and rear triangle**, not a 
 - **Current Juin crank: 165mm, from the owner's memory, not checked.** Read the stamp on the back of the arm near the pedal.
 - Going from 165 to 170mm: lower the saddle about 5mm; the pedal sits 5mm closer to the ground at the bottom of the stroke and the knee bends a little more at the top. Check pedal strike in corners, toe clearance, front child seat knee room and the fold.
 
+### 46T options for the EliLee X310 (researched 29 Nov 2026)
+
+Interface: sellers call it Easton / CINCH direct mount (Ti-Parts: "Elilee 13T"). Confirm with the seller before ordering any ring. Weights are seller figures. Chainline with each option is **not checked**.
+
+**Direct mount, no spider**
+
+| Ring | 46T weight | Price | SRAM Flattop | Notes |
+|---|---|---|---|---|
+| [Wolf Tooth Cinch](https://www.wolftoothcomponents.com/products/direct-mount-chainrings-for-easton-cinch) | 129g | US$89.95, in stock | Yes | Offset not shown |
+| [PassQuest AXS Aero Cinch](https://www.offthefront.cc/products/pass-quest-aero-direct-mount-chainring-sram-axs-easton-cinch) | 144g | £64.99, UK stock | 12/13-speed | 3mm inboard offset |
+| [Garbaruk Cinch](https://global.garbaruk.com/shop/dm-chainring-for-easton-cinch-840) | not given per size (page shows 79g) | US$78.20, made to order 7-14 days | Page lists Flattop **13-speed** only; do not assume 12-speed | 4.5mm offset at 46T round |
+
+Easton's own: the Flattop ring page lists 36-44T only; a retailer's Easton 46T says not Flattop compatible.
+
+**Spider + 110 BCD ring**
+
+| Part | Weight | Price | Notes |
+|---|---|---|---|
+| [EliLee carbon spider, 4-bolt or 5-bolt](https://www.offthefront.cc/products/elilee-carbon-spider-4-bolt-110-bcd) | 32g | £170, UK stock | 7.6mm chainline offset |
+| EliLee alloy spider | 51g (eBay listing) | ~US$48-50 | Listing snippets only; bolt count per listing |
+| [Garbaruk 110 BCD 5-bolt ring](https://global.garbaruk.com/shop/110-bcd-5-bolt-chainring-814) | 46T weight not given (page shows 38g) | US$66.30, 10 left | Flattop 12/13-speed listed; 46T offered |
+| [PassQuest 110 BCD 4-bolt AXS ring](https://pq-bike.com/products/shimano-x110-bcd-4-bolt-aero-round-aero-narrow-wide-chainring-%E7%9A%84%E5%89%AF%E6%9C%AC) | 116g | page shows US$6, looks like a placeholder | Shimano asymmetric 4-bolt; AXS 12/13-speed |
+
+- 4-bolt and 5-bolt rings do not interchange. Extralite 110 BCD 46T (64g, in `C_Line_Parts_List.md`): bolt pattern and Flattop support not recorded.
+- **Advice: Wolf Tooth direct mount** (one part, in stock, Flattop stated), after confirming interface and chainline.
+
 ### Chainring decision: 54T or 46T (open, 29 Nov 2026)
 
 On the fitted 42-406 tyres with the 10-36T cassette. Wheel size is estimated.
