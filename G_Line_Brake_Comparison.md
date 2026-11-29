@@ -1,7 +1,7 @@
 # G Line brakes: UltraLevers 3S setup vs Juin hydraulic
 
 **Date:** 26 Nov 2026, updated 27 Nov 2026. **Bought:** Extralite UltraLevers 3S (levers). **Tools:** Firecrawl.
-Weights exclude rotors (160mm 6-bolt in every case).
+Weights exclude rotors (160mm Centerlock in every case).
 
 ## Levers
 UltraLevers 3S: 40g on [Extralite's page](https://www.extralite.com/products/901) (read as the pair; earlier repo note 41g). The [manual](https://admin-new.extralite.com/docs/docs_68247addcad1b.pdf) says caliper and cantilever brakes (short pull). They have no master cylinder, so they cannot drive a full hydraulic caliper.

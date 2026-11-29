@@ -15,7 +15,7 @@
 | Headset | Chris King |
 | Front / rear blocks, stem cap | Juin float front block, Juin rear suspension block, Juin stem cap |
 | Brakes | Juin 4-pot **full hydraulic**, red Juin hydraulic levers + hoses. Caliper model unconfirmed, likely the Juin JF401 4-piston set (it exists: Shopee SG ~S$750, US$650) |
-| Rotors | 160mm **6-bolt** two-piece (confirmed) |
+| Rotors | Juin 160mm **Centerlock** (corrected by owner, 29 Nov) |
 | Drivetrain | **SRAM Force AXS (wireless) 1x12**, modified Union Jack chain tensioner; Juin crank 54T; Juin BSA24 ceramic BB |
 | Wheels | **SMC 12-speed XDR carbon**, RHET ceramic hubs; Schwalbe G-One 54-406 |
 | Easy wheels / extras | Juin 79mm easy wheels + extender bar, Juin axle kickstand, Juin seatpost clamp |
@@ -39,7 +39,7 @@
 - Move the G Line's Juin 4-pot hydraulic set (calipers, levers, hoses) to the mini velo, only after its flat-bar conversion; check flat vs post mount.
 - Put the mini velo's Juin R1 hybrids on the G Line with **Extralite UltraLevers 3S** (short-pull, 41g/pair, 22.2mm clamp). Not the UltraLevers 3 (long-pull, mushy with R1). No meaningful 2025 vs 2026 3S difference found.
 - Hoses can be shortened (cut square, new olive + insert, re-bleed with mineral oil; shop ~S$30-60).
-- Both bikes use 160mm 6-bolt rotors, so they are interchangeable. Re-bed or fit new pads, check thickness and pad compound (resin only), 4-pot pad coverage, T25 ~6Nm.
+- Corrected 29 Nov: the G Line uses 160mm Centerlock rotors; the mini velo is listed with 6-bolt. They are not a direct swap (a 6-bolt rotor fits a CL hub with an adapter; a CL rotor does not fit a 6-bolt hub). When fitting, re-bed or fit new pads, check thickness and pad compound (resin only), 4-pot pad coverage.
 - Juin Tech: reputable, strong on hybrid brakes; full hydraulic less proven; local spares harder.
 
 ## Wheelset swap with mini velo: not recommended

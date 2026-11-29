@@ -1,13 +1,13 @@
 # Foldie Project: 160mm disc rotor list (T20 + G Line lists merged, plus 19 more)
 
-**Date:** 25 Nov 2026. **Mount matters:** the T20 uses **Centerlock (CL)**; the G Line takes **6-bolt**. A CL rotor does not fit the G Line and a 6-bolt rotor needs a ~20g adapter on a CL hub.
+**Date:** 25 Nov 2026, G Line mount corrected 29 Nov. **Mount matters:** the T20 and the G Line both use **Centerlock (CL)** (G Line: owner, 29 Nov). A 6-bolt rotor needs a ~20g adapter on a CL hub. Older notes below marking rotors "G Line" because they are 6-bolt predate this correction.
 **Sources:** `T20_Build_Plan.md` §3, `T20_Build_Options.md` rotors, `G_Line_Current_Parts_List.md` row 12, Carbon-Ti, Ti-Parts weigh-in (May 2026, weights measured per rotor), Weight Weenies thread, absoluteBLACK, Modern Bike (US retailer, prices in US$, no weights shown), Fair Wheel Bikes, Google Shopping SG (25 Nov, S$).
 **Weights** are at 160mm unless stated. "claimed" = maker figure; "measured" = Ti-Parts scale.
 
 ## A. Rotors already in the two lists
 | # | Rotor | Mount | Weight (g) | Price | Bike | Note |
 |---|---|---|---|---|---|---|
-| 1 | Current G Line rotors (model unconfirmed) | 6-bolt, two-piece | 95-130 each (est.) | 150-300 S$ pair (est.) | G Line | Row 12 of the G Line parts list |
+| 1 | Current G Line rotors: Juin, likely RT01 (model unconfirmed) | CL | 101 claimed if RT01 (some sellers 105-107) | 150-300 S$ pair (est.) | G Line | Row 12 of the G Line parts list |
 | 2 | Carbon-Ti X-Rotor SteelCarbon 3 | 6-bolt | 80 each | EUR 185 incl. 22% VAT (Carbon-Ti) | G Line | Published |
 | 3 | Carbon-Ti X-Rotor SteelCarbon 3 | CL | 98 claimed, 96.4 measured | EUR 220 incl. VAT; US$164-296 elsewhere | T20 | See shop list below |
 | 4 | Carbon-Ti X-Rotor SteelCarbon 2 | 6-bolt (likely) | ~80-85 (est., unconfirmed) | discontinued | G Line | Not on Carbon-Ti's site |
