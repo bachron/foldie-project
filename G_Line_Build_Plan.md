@@ -92,6 +92,9 @@ One table for all options checked. Weights and prices are seller figures, before
 | Garbaruk 50T oval | 110 BCD 5-bolt | 113g + spider | €69.70, 7-14 days | Yes | |
 | [Garbaruk AERO, 46T offered](https://global.garbaruk.com/shop/110-bcd-5-bolt-aero-813) | 110 BCD 5-bolt | not checked + spider | US$77.35 | Yes | |
 | [PassQuest 46T](https://pq-bike.com/products/shimano-x110-bcd-4-bolt-aero-round-aero-narrow-wide-chainring-%E7%9A%84%E5%89%AF%E6%9C%AC) | 110 BCD 4-bolt asym. | 116g + spider | not reliable (page shows US$6) | Yes (AXS 12-speed) | |
+| [Lightworks V2 carbon 46T](https://www.elitecustom.sg/products/lightworks-1x-chainring) | 110 BCD 5-arm | 52g + spider (distributor chart) | S$245, **sold out** | AXS 12-speed claimed; Flattop not named | Wave-tooth 1x. Official SG distributor warns of counterfeits |
+| [Lightworks V2 carbon 50T](https://www.elitecustom.sg/products/lightworks-1x-chainring) | 110 BCD 5-arm | 60g + spider | S$245, available | AXS 12-speed claimed; Flattop not named | |
+| [Lightworks V2 carbon 54T](https://www.elitecustom.sg/products/lightworks-1x-chainring) | 110 BCD 5-arm | 72g + spider | stock not read | AXS 12-speed claimed; Flattop not named | Older tracker figure: 79g |
 | [Extralite OctaPhase2 46T](https://www.extralite.com/products/972/octaphase2) (newer) | 110 BCD 5-bolt | 62g + spider (claimed) | from €86.09; 46T has no surcharge in the owner's 29 Nov screenshot, page showed in stock | **Not stated** (12s and 13s; Flattop not named or excluded) | Ask Extralite before buying |
 | [Extralite OctaPhase (original, special price) 46T](https://www.extralite.com/products/773/octaphase) | 110 BCD 5-bolt | 62g + spider (R2-Bike weighed 63g) | €60, 46T not available; [R2-Bike](https://r2-bike.com/EXTRALITE-Chainring-Road-OctaPhase-1-speed-BCD-110-46-Teeth) €74.79, stock not confirmed | **No: maker excludes Flat-Top** | Not for the current chain if it is Flattop |
 | [Garbaruk 46T round](https://www.garbaruk.com/shop/130-bcd-5-bolt-chainring-818) | 130 BCD 5-bolt | 70g | €62.05, 1 left | **Not listed** | No matching spider found |
@@ -114,6 +117,7 @@ One table for all options checked. Weights and prices are seller figures, before
 - 4-bolt and 5-bolt rings do not interchange.
 - Other checks: Easton's own Flattop ring page lists 36-44T only. A Garbaruk Race Face Cinch MTB ring (US$68) was not checked.
 - **Interface evidence:** [Slayer of Grams video](https://www.youtube.com/watch?v=g4ylBR9R7zE) (auto captions read): runs a Garbaruk direct mount ring on an X310 (reads as 44T, 112.6g) and says the interface is Easton / Race Face. Supports mount fit only, not chainline, Flattop, 46T or G Line fit.
+- **Owner is leaning towards Garbaruk (29 Nov 2026), not decided.** Best-supported Garbaruk option: 110 BCD 5-bolt with an EliLee 5-bolt spider.
 - **Recommendation: Alugear 46T round Cinch** (one part, 106g, Flattop listed), after confirming the EliLee mount and chainline. If Garbaruk confirms 12-speed fit, its Cinch ring becomes a good option too. For a spider setup: Garbaruk 5-bolt.
 
 ### Chainring decision: 54T or 46T (open, 29 Nov 2026)
