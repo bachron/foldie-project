@@ -95,6 +95,16 @@ Easton's own: the Flattop ring page lists 36-44T only; a retailer's Easton 46T s
 | [Garbaruk 110 BCD 5-bolt ring](https://global.garbaruk.com/shop/110-bcd-5-bolt-chainring-814) | 46T weight not given (page shows 38g) | US$66.30, 10 left | Flattop 12/13-speed listed; 46T offered |
 | [PassQuest 110 BCD 4-bolt AXS ring](https://pq-bike.com/products/shimano-x110-bcd-4-bolt-aero-round-aero-narrow-wide-chainring-%E7%9A%84%E5%89%AF%E6%9C%AC) | 116g | page shows US$6, looks like a placeholder | Shimano asymmetric 4-bolt; AXS 12/13-speed |
 
+**Garbaruk [spider-mount rings](https://global.garbaruk.com/shop/category/1x-chainrings-spider-mount-7) (checked 29 Nov).** These are rings; no Garbaruk crank spider was seen. All below offer 46T. The pages read "Not Available For Sale" with no size selected.
+
+| Ring | Mount | Chain text on page | Price seen |
+|---|---|---|---|
+| [110 BCD 5-bolt](https://global.garbaruk.com/shop/110-bcd-5-bolt-chainring-814) | 5-bolt | Flattop **12 and 13-speed** | US$59.50-66.30 |
+| [110 BCD 5-bolt AERO](https://global.garbaruk.com/shop/110-bcd-5-bolt-aero-813) | 5-bolt | Flattop **12 and 13-speed** | US$77.35 |
+| [For Shimano GRX](https://global.garbaruk.com/shop/garbaruk-chainring-for-shimano-grx-843) | GRX cranks; BCD not stated | "Flattop", speed not stated | US$77.35 |
+| [For Ultegra 8000](https://global.garbaruk.com/shop/garbaruk-chainring-for-shimano-ultegra-8000-849) | 110 BCD 4-bolt asymmetric | Flattop 13-speed only | US$112.20-114.75 |
+| [For Dura-Ace 9200](https://global.garbaruk.com/shop/110bcd-for-shimano-dura-ace-9200-815) | BCD not stated | Flattop 13-speed only | US$135.15 |
+
 - 4-bolt and 5-bolt rings do not interchange. Extralite 110 BCD 46T (64g, in `C_Line_Parts_List.md`): bolt pattern and Flattop support not recorded.
 - **Advice: Wolf Tooth direct mount** (one part, in stock, Flattop stated), after confirming interface and chainline.
 
