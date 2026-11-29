@@ -17,7 +17,7 @@
 | Brakes | Juin 4-pot **full hydraulic**, red Juin hydraulic levers + hoses. Caliper model unconfirmed, likely the Juin JF401 4-piston set (it exists: Shopee SG ~S$750, US$650) |
 | Rotors | Juin 160mm **Centerlock** (corrected by owner, 29 Nov) |
 | Drivetrain | **SRAM Force AXS (wireless) 1x12**, modified Union Jack chain tensioner; Juin crank 54T; Juin BSA24 ceramic BB |
-| Wheels | **SMC 12-speed XDR carbon**, RHET ceramic hubs; Schwalbe G-One 54-406 |
+| Wheels | **SMC 12-speed XDR carbon**, RHET ceramic hubs; Continental Contact Urban 42-406 (changed by 29 Nov 2026) |
 | Easy wheels / extras | Juin 79mm easy wheels + extender bar, Juin axle kickstand, Juin seatpost clamp |
 | Contact points | Hexagon Ti seatpost, Fizik carbon saddle, Ergon grips, free Schmolke carbon bar 31.8mm |
 | Fork | Juin Tech-branded |

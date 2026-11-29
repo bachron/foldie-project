@@ -65,9 +65,9 @@ Corrected 18 Nov: the Silverrock quote is the fork **and rear triangle**, not a 
 - **BBInfinite option (checked 29 Nov, only needed if the Juin BB fails the checks or is being replaced):** [BSA English Shimano Road](https://www.bbinfinite.com/products/bsa-threaded-cups-shimano-road-bottom-brackets), 68mm shell, 24mm spindle, 6805 bearings. Ceramitech 89g, WS2 88g, ABEC-7 steel 91g. Page shows US$220, all sold out. The maker lists Shimano HollowTech road cranks and does not name EliLee; installed width not published. SG: [16B ceramic](https://www.16bcycle.com/collections/bbinfinite/products/bbinfinite-bb24-ceramic-bottom-bracket) US$213 as displayed and [16B steel](https://www.16bcycle.com/collections/bbinfinite/products/bbinfinite-abec-7-24mm-bottom-bracket) US$158, both unavailable (S$269 / S$199 on 25 Oct); [Bike Stop](https://bikestop.com.sg/products/bbinfinite-bottom-bracket-bsa-english-threaded-ceramictech) 24mm S$399, out of stock. Do not buy the GXP (24/22mm), MTB 73mm, DUB or M30 versions for this crank.
 
 ### Gearing: 54T chainring x 10-36T cassette (analysed 20 Nov, updated 21 Nov 2026)
-Owner confirmed (21 Nov): 54T chainring with the 10-36T 12-speed cassette is the final choice. Tyres: now Schwalbe G-One 54-406, future Continental Contact Urban 40-45-406 (owner, 21 Nov). Rolling circumference is not published for every size: the Cateye table lists 40-406 at 1,490 mm, 47-406 at 1,515 mm and 50-406 at 1,565 mm and has no 54-406 row. I used about 1,590 mm for the 54-406 (extrapolated, estimate) and about 1,505 mm for a 42-406 (interpolated, estimate); both are good to roughly 1 percent. Cogs assumed to be 10-11-12-13-15-17-19-21-24-28-32-36 (SRAM XG-1270 10-36T layout).
+Owner confirmed (21 Nov): 54T chainring with the 10-36T 12-speed cassette is the final choice. **Tyres: Continental Contact Urban 42-406 are fitted (owner, 29 Nov 2026), so the 42-406 columns are the current ones.** The 54-406 columns are for the old Schwalbe G-One. Rolling circumference is not published for every size: the Cateye table lists 40-406 at 1,490 mm, 47-406 at 1,515 mm and 50-406 at 1,565 mm and has no 54-406 row. I used about 1,590 mm for the 54-406 (extrapolated, estimate) and about 1,505 mm for a 42-406 (interpolated, estimate); both are good to roughly 1 percent. Cogs assumed to be 10-11-12-13-15-17-19-21-24-28-32-36 (SRAM XG-1270 10-36T layout).
 
-| Cog | Gear inches now (54-406) | Gear inches future (42-406) | km/h at 90 rpm now | km/h at 90 rpm future |
+| Cog | Gear inches old (54-406) | Gear inches now (42-406) | km/h at 90 rpm old | km/h at 90 rpm now |
 |---|---|---|---|---|
 | 10 | 108 | 102 | 46.4 | 43.9 |
 | 12 | 90 | 85 | 38.6 | 36.6 |
@@ -95,7 +95,7 @@ Owner confirmed (21 Nov): 54T chainring with the 10-36T 12-speed cassette is the
 | Part | Current | Candidates | Status |
 |---|---|---|---|
 | Wheelset | SMC 12-speed XDR carbon, RHET hubs, ~1,000-1,105g | None | Keep. Do not swap with the mini velo (axles, freehub, tyre clearance) |
-| Tyres | Schwalbe G-One 54-406, ~900-1,050g pair (est.; ~750-875g after the 10 kg rescale) | **Chosen (21 Nov): Continental Contact Urban 42-406, 710g pair** (~-100g on the rescaled baseline). Also: 50-406 860g pair; 55-406 G Line, ~1,120g pair. Full list: `G_Line_Tyre_List.md` | Chosen. Check rim width and carbon fork/triangle clearance before buying |
+| Tyres | Continental Contact Urban 42-406, 710g pair (maker/T20 figure, not weighed) | Replaced the Schwalbe G-One 54-406. Other sizes: `G_Line_Tyre_List.md` | **Fitted (owner, 29 Nov 2026)** |
 
 ## 5. Cockpit and seating
 | Part | Current | Candidates | Status |
@@ -122,7 +122,7 @@ Owner confirmed (21 Nov): 54T chainring with the 10-36T 12-speed cassette is the
 | Carbon pedals | look-alike WOOdman (-105g) | ~9.7 kg | ~S$55 |
 | Ti stem | Chris Yeo (-265g) | ~9.45 kg | S$980 |
 | Silverrock fork + triangle set | Chris Yeo (-830g) | ~8.6 kg | S$1,580 |
-| Tyres | Continental Contact Urban 42-406 (-100g) | **~8.5 kg** | ~S$140 (est.; 42-406 price not checked) |
+| Tyres | Continental Contact Urban 42-406 (fitted 29 Nov) (-100g) | **~8.5 kg** | ~S$140 (est.; 42-406 price not checked) |
 | **Total** | | **~8.5 kg, about -1.5 kg** | **~S$2,755** |
 
 The range is wide (about 8.0-9.0 kg) because the stock bar, pedals, stem, fork and tyres are still unweighed. Savings by cost (redone on the 10 kg baseline): the set is the best value (~S$1,900/kg saved), tyres ~S$1,400/kg, pedals ~S$500/kg, the Ti stem by far the worst (~S$3,700/kg, and it could save as little as ~150g). Overall ~S$1,850/kg. The M stem will also be taller and a little heavier than the S figures here. Possible later: Praxis Doon crank + M30 BB (~150-250g), lighter saddle (~50-100g). Not included: the M conversion's longer seatpost.
@@ -146,5 +146,5 @@ The range is wide (about 8.0-9.0 kg) because the stock bar, pedals, stem, fork a
 | Fork + rear triangle | Silverrock carbon set, Chris Yeo | 1,580 | -680 to -990g | Chosen |
 | Handlebar | Schmolke carbon 31.8mm | free (provided) | -130 to -250g | Chosen |
 | Pedals | Carbon look-alike (WOOdman style), Carousell | ~55 | -30 to -180g | Chosen |
-| Tyres x2 | Continental Contact Urban 42-406 (355g each) | ~140 (est., 50-406 price; 42-406 not checked) | -40 to -165g | Chosen |
+| Tyres x2 | Continental Contact Urban 42-406 (fitted 29 Nov) (355g each) | ~140 (est., 50-406 price; 42-406 not checked) | -40 to -165g | Fitted |
 | **Total** | | **~2,755** | **about -1,000 to -2,000g (mid -1.5 kg)** | |

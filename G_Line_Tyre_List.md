@@ -1,5 +1,7 @@
 # Foldie Project: Brompton G Line tyre list
 
+**Fitted (owner, 29 Nov 2026): Continental Contact Urban 42-406.** The G-One described as current below is the old tyre.
+
 **Date:** 18 Nov 2026. **Chosen (21 Nov 2026, owner): Continental Contact Urban 42-406 (20 x 1.6), changed from the 50-406 chosen on 18 Nov.** **Size:** 20" / 406mm bead seat, SMC carbon rims, G Line frame designed for 54-406.
 **Current tyres:** Schwalbe G-One 54-406 (G-One Allround, the stock G Line tyre). Weight is not published in anything I found; I estimate ~450-525g each (900-1,050g a pair), unweighed.
 **Owner note (21 Nov 2026):** the tyre planned for later is a Contact Urban in 40-45-406, narrower than the 50-406 chosen above. The Contact Urban in that range is the 42-406 (20 x 1.6, 355g each per the T20 plan, 710g a pair), about 150g a pair lighter than the 50-406 and roughly 190-340g lighter than the current G-One pair (est.). On 21 Nov the owner confirmed the switch to the 42-406; the Chosen line and totals are updated. The 42-406 price was not checked, so the S$140 figure is still the 50-406 estimate.

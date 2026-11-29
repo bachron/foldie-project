@@ -33,7 +33,7 @@
 | 18 | Added / swapped | Cassette | SRAM Force, 12-speed XDR, 10-36T (owner physically checked, 23 Nov). SRAM Force XG-1270 10-36T cogs are 10-11-12-13-15-17-19-21-24-28-32-36 | 260-330 | 300-500 | Low |
 | 19 | Added / swapped | Chain | 12-speed | 230-280 | 60-120 | Low |
 | 20 | Added / swapped | Wheelset | SMC 12-speed XDR carbon, 406. SMC Plume DW2 from 945g; 1,080g +/-25 and US$1,238 on one retailer | 1,000-1,105 | 1,500-1,750 | Med |
-| 21 | Added / swapped | Tyres x2 | Schwalbe G-One 54-406. Tyre model from chat summary | 900-1,050 | 110-170 | Low |
+| 21 | Added / swapped | Tyres x2 | Continental Contact Urban 42-406, fitted by 29 Nov 2026 (owner); replaced the Schwalbe G-One 54-406. Totals in this file still use the old G-One figures | 710 (not weighed) | price paid not recorded | Medium |
 | 22 | Added / swapped | Inner tubes x2 |  | 180-260 | 25-45 | Low |
 | 23 | Added / swapped | Easy wheels + extender bar | Juin 79mm | 100-160 | 150-280 | Low |
 | 24 | Added / swapped | Kickstand | Juin axle | 40-70 | 80-160 | Low |
@@ -58,7 +58,7 @@
 | Silverrock carbon **fork + rear triangle** set (Chris Yeo) | S$1,580 | Current fork 600-900g (est.) + steel rear triangle 1,240-1,310g | about **-680 to -990g** (old parts scaled to the 10 kg baseline) | Retailer lists rear triangle 368g + thru-axle and accessories 99.5g = 467.5g, 142mm thru-axle; fork 388g incl. thru-axle (T20 plan) |
 | Schmolke carbon bar 31.8mm | free (provided) | Stock bar 280-380g (est.) | about **-130 to -250g** | Schmolke 65-105g |
 | Carbon pedals, a WOOdman look-alike from Carousell | ~S$55 | Stock pedals 350-420g (est.) | about **-30 to -180g** | Genuine WOOdman is listed at 168-186g a pair; a copy's real weight is unknown |
-| Tyres x2: Continental Contact Urban 42-406 | ~S$140 (est., 50-406 price; 42-406 and SG price not checked) | Current tyres 900-1,050g pair (est.) | about **-40 to -165g** (710g pair) | 355g each (T20 plan figure); see `G_Line_Tyre_List.md` |
+| Tyres x2: Continental Contact Urban 42-406 (**fitted**, 29 Nov) | ~S$140 (est., 50-406 price; 42-406 and SG price not checked) | Current tyres 900-1,050g pair (est.) | about **-40 to -165g** (710g pair) | 355g each (T20 plan figure); see `G_Line_Tyre_List.md` |
 | **Total** | **~S$2,755** | | about **-1,000 to -2,000g**, mid about **-1.5 kg** | |
 
 **Measured (owner, 21 Nov 2026, rough scale): the bike is about 10 kg.** That is below the 10.9 kg low end of the estimate above, so the part weights in this table are too high by about 2 kg in total. The savings in this section were redone by scaling every old-part weight by 10/12 and subtracting the new-part weight. Estimated bike after these: about **8.5 kg** (range 8.0-9.0 kg). Weigh the old parts as they come off to replace the estimates.

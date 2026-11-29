@@ -41,9 +41,9 @@
 | 33 | Wheels | Wheelset: SMC Plume DW2 carbon, 406 | T20 | 945-1,045 (RHET) / 1,025-1,130 (Hubsmith R027) | not priced | Decided | Hub still open |
 | 34 | Wheels | Tyres x2: Continental Contact Urban 50-406 | T20 | 860 pair | ~US$55 each | Decided | |
 | 35 | Wheels | Wheelset: SMC 12-speed XDR carbon, 406 | G Line | 1,000-1,105 | S$1,500-1,750 | Current | |
-| 36 | Wheels | Tyres x2: Schwalbe G-One 54-406 | G Line | 900-1,050 pair (est.) | S$110-170 | Current | |
+| 36 | Wheels | Tyres x2: Schwalbe G-One 54-406 | G Line | 900-1,050 pair (est.) | S$110-170 | Replaced | |
 | 37 | Wheels | Inner tubes x2 | G Line | 180-260 | S$25-45 | Current | |
-| 38 | Wheels | Tyres x2: Continental Contact Urban 42-406 | G Line | 710 pair | ~S$140 (est.) | Chosen upgrade | 42-406 price not checked |
+| 38 | Wheels | Tyres x2: Continental Contact Urban 42-406 | G Line | 710 pair | ~S$140 (est.) | Current | Fitted by 29 Nov; price paid not recorded |
 | 39 | Cockpit | Handlebar: carbon 31.8mm (Schmolke, Darimo, Ridea or WOOdman SL) | Both | 65-105 (Schmolke) | S$233-551 by model | Carbon decided, model open | |
 | 40 | Cockpit | Grips: Ergon GP2 Evo | Both | 230 (S) / ~260 (L) | ~S$57-73 | Selected | |
 | 41 | Cockpit | Headset: H&H alloy (A/C/P/T pattern) or WOOdman Axis BPT (G Line pattern) | T20 | 96.3 / 105 | ~S$90 / ~S$155 | Open | Depends on frame pattern |
