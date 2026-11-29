@@ -64,6 +64,12 @@ Corrected 18 Nov: the Silverrock quote is the fork **and rear triangle**, not a 
 - **Spider:** sold separately. Match its bolt pattern to the ring.
 - **BBInfinite option (checked 29 Nov, only needed if the Juin BB fails the checks or is being replaced):** [BSA English Shimano Road](https://www.bbinfinite.com/products/bsa-threaded-cups-shimano-road-bottom-brackets), 68mm shell, 24mm spindle, 6805 bearings. Ceramitech 89g, WS2 88g, ABEC-7 steel 91g. Page shows US$220, all sold out. The maker lists Shimano HollowTech road cranks and does not name EliLee; installed width not published. SG: [16B ceramic](https://www.16bcycle.com/collections/bbinfinite/products/bbinfinite-bb24-ceramic-bottom-bracket) US$213 as displayed and [16B steel](https://www.16bcycle.com/collections/bbinfinite/products/bbinfinite-abec-7-24mm-bottom-bracket) US$158, both unavailable (S$269 / S$199 on 25 Oct); [Bike Stop](https://bikestop.com.sg/products/bbinfinite-bottom-bracket-bsa-english-threaded-ceramictech) 24mm S$399, out of stock. Do not buy the GXP (24/22mm), MTB 73mm, DUB or M30 versions for this crank.
 
+### Crank arm length: 170mm (owner, 29 Nov 2026)
+
+- **New crank: 170mm.** Rider height 176cm.
+- **Current Juin crank: 165mm, from the owner's memory, not checked.** Read the stamp on the back of the arm near the pedal.
+- Going from 165 to 170mm: lower the saddle about 5mm; the pedal sits 5mm closer to the ground at the bottom of the stroke and the knee bends a little more at the top. Check pedal strike in corners, toe clearance, front child seat knee room and the fold.
+
 ### Chainring decision: 54T or 46T (open, 29 Nov 2026)
 
 On the fitted 42-406 tyres with the 10-36T cassette. Wheel size is estimated.
