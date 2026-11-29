@@ -42,7 +42,7 @@ Research EliLee carbon cranks for the G Line, check bottom bracket fit, and comp
 - `G_Line_Build_Plan.md`, "Chainring table for the EliLee X310" and "Chainring decision".
 - `T20_Build_Options.md`, "EliLee carbon cranks" and "Chainring".
 - Earlier same-day handoff: `HANDOFF_g-line-bb-rotors-mini-velo-shifting_2026-11-29.md`.
-- Repo is public: no personal details, seller names or screenshots. This session added the rider's height to the build plan's crank length section; ask the owner whether to remove it.
+- Repo is public: no personal details, seller names or screenshots. The rider's height in the build plan's crank length section stays: the owner chose to keep it (29 Nov).
 - Show a recommendation under any shortlist table.
 
 ## Resume instructions
