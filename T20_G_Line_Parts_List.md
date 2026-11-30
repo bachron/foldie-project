@@ -37,7 +37,7 @@
 | 29 | Brakes | Levers: Extralite UltraLevers 3 | T20 | 46 pair | not priced | Recommended | |
 | 30 | Brakes | Rotors x2, Centerlock | T20 | candidates 77-115 each at 160mm | see `Rotor_List_160mm.md` | Open | 140mm if flat mount, 160mm if post |
 | 31 | Brakes | Brake set: Juin 4-piston hydraulic (likely JF401, flat mount) | G Line | 450-600 | S$750-870 | Current | Planned to move to the mini velo |
-| 32 | Brakes | Rotors x2: Juin 160mm Centerlock, likely RT01 | G Line | 202-214 pair (if RT01) | S$150-300 | Current | Corrected 29 Nov (not 6-bolt) |
+| 32 | Brakes | Rotors x2: Juin 160mm Centerlock RT01 | G Line | 202-214 pair | 110 (S$ assumed, each or pair not stated) | Current | Corrected 29 Nov (not 6-bolt) |
 | 33 | Wheels | Wheelset: SMC Plume DW2 carbon, 406 | T20 | 945-1,045 (RHET) / 1,025-1,130 (Hubsmith R027) | not priced | Decided | Hub still open |
 | 34 | Wheels | Tyres x2: Continental Contact Urban 50-406 | T20 | 860 pair | ~US$55 each | Decided | |
 | 35 | Wheels | Wheelset: SMC 12-speed XDR carbon, 406 | G Line | 1,000-1,105 | S$1,500-1,750 | Current | |

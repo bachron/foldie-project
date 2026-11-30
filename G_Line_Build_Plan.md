@@ -161,7 +161,7 @@ On the fitted 42-406 tyres with the 10-36T cassette. Wheel size is estimated.
 | Part | Current | Plan | Status |
 |---|---|---|---|
 | Calipers, levers, hoses | Juin 4-piston hydraulic (likely JF401, flat mount), ~450-600g | Move this set to the mini velo (after its flat-bar conversion); fit the mini velo's Juin R1 hybrids with Extralite UltraLevers 3S (41g/pair, 22.2mm, short-pull) | Planned. Check mount type on the mini velo, hose length, pad compound |
-| Rotors | Juin 160mm Centerlock x2 (likely RT01, 101g claimed) | Keep as is | Keep. Corrected 29 Nov: not 6-bolt. A 6-bolt rotor needs a ~20g adapter |
+| Rotors | Juin 160mm Centerlock x2 (RT01, 101g claimed; price 110) | Keep as is | Keep. Corrected 29 Nov: not 6-bolt. A 6-bolt rotor needs a ~20g adapter |
 
 ## 4. Wheels and tyres
 | Part | Current | Candidates | Status |

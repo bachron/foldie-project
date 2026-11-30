@@ -7,7 +7,7 @@
 ## A. Rotors already in the two lists
 | # | Rotor | Mount | Weight (g) | Price | Bike | Note |
 |---|---|---|---|---|---|---|
-| 1 | Current G Line rotors: Juin, likely RT01 (model unconfirmed) | CL | 101 claimed if RT01 (some sellers 105-107) | 150-300 S$ pair (est.) | G Line | Row 12 of the G Line parts list |
+| 1 | Current G Line rotors: Juin RT01 (confirmed by owner, 30 Nov) | CL | 101 claimed (some sellers 105-107) | 110 (owner, 30 Nov; S$ assumed, each or pair not stated) | G Line | Row 12 of the G Line parts list |
 | 2 | Carbon-Ti X-Rotor SteelCarbon 3 | 6-bolt | 80 each | EUR 185 incl. 22% VAT (Carbon-Ti) | G Line | Published |
 | 3 | Carbon-Ti X-Rotor SteelCarbon 3 | CL | 98 claimed, 96.4 measured | EUR 220 incl. VAT; US$164-296 elsewhere | T20 | See shop list below |
 | 4 | Carbon-Ti X-Rotor SteelCarbon 2 | 6-bolt (likely) | ~80-85 (est., unconfirmed) | discontinued | G Line | Not on Carbon-Ti's site |
@@ -53,3 +53,18 @@ Rows 28-29 weights include a ~20g 6-bolt-to-CL adapter, so the bare 6-bolt rotor
 | Power Meter City (eBay) | US$270 | |
 | Cycle Project Store (SG) | US$273 | Sold out |
 | Ti-Parts test price | US$296 per rotor | May 2026, shipped to Singapore |
+
+## D. Ashima 160mm variants (checked 30 Nov 2026)
+| Variant | Mount | Weight (g) | Price (each) | Stock | Source |
+|---|---|---|---|---|---|
+| Ai2, one-piece, with CL adapter | 6-bolt + adapter | 95 listed, incl. Ashima CL adapter (Ti-Parts measured 92.5 with an adapter) | S$60, coloured | Black/Red/Blue/Gold listed; Plain and White sold out | Elite Custom |
+| AiNeon G3 | CL | 95 without lockring; 100 with Ashima lockring | S$85 without; S$100 with | not stated | Elite Custom |
+| AiNeon G2, with CL adapter | 6-bolt + adapter | 99 incl. adapter | S$100 | not stated | Elite Custom |
+| AiRotor, with CL adapter | 6-bolt + adapter | 107 incl. adapter | S$55 | Red/Blue/Gold/White listed; Black and Plain sold out | Elite Custom |
+| Ashima Centerlock Rotor, alloy carrier | CL | ~122 (column read from page text) | US$37.95 page price, variant not confirmed | in stock, variant not confirmed | Fair Wheel Bikes |
+| Ashima Centerlock Rotor, steel carrier | CL | ~133 | same page | same | Fair Wheel Bikes |
+| Ai2, bare | 6-bolt | ~72, without bolts (~12g) | US$25 page price, size not confirmed | out of stock | Fair Wheel Bikes |
+| AiNeon, bare | 6-bolt | ~78 (bolts ~6g) | US$55 page price, size not confirmed | out of stock | Fair Wheel Bikes |
+
+Weights are retailer figures, not weighed by us. Links: https://www.elitecustom.sg/products/ashima-ai2-ultra-light-disc-rotor-centerlock , .../ashima-aineon-g3-ultra-light-disc-rotor-centerlock , .../ashima-aineon-ultra-light-disc-rotor-centerlock , .../ashima-airotor-ultra-light-disc-rotor-centerlock , https://www.fairwheelbikes.com/ashima-centerlock-rotor.html , https://www.fairwheelbikes.com/ashima-ai2-super-light-rotor.html , https://www.fairwheelbikes.com/ashima-aineon-disc-brake-rotor.html
+
