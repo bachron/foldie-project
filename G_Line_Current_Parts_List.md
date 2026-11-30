@@ -24,7 +24,7 @@
 | 9 | Added / swapped | Front block | Juin float | 90-150 | 180-300 | Low |
 | 10 | Added / swapped | Rear block | Juin suspension | 60-110 | 120-220 | Low |
 | 11 | Added / swapped | Brake set (2 calipers, levers, hoses) | Juin 4-piston hydraulic, probably JF401, flat mount. JF401 exists: Shopee SG S$749.90, US retailer US$650 | 450-600 | 750-870 | Med |
-| 12 | Added / swapped | Rotors x2 | Juin 160mm Centerlock (owner, 29 Nov; replaces the earlier 6-bolt entry). RT01 (confirmed by owner, 30 Nov): 101g claimed each per Juin's Instagram and bzsportcycles.com; other sellers list 105-107g. Lockrings extra | 202-214 (pair) | 110 (owner, 30 Nov; S$ assumed, each or pair not stated) | Med |
+| 12 | Added / swapped | Rotors x2 | Juin 160mm Centerlock (owner, 29 Nov; replaces the earlier 6-bolt entry). RT01 (confirmed by owner, 30 Nov): 101g claimed each per Juin's Instagram and bzsportcycles.com; other sellers list 105-107g. Lockrings extra | 202-214 (pair) | 110 each, 220 pair (owner, 30 Nov; S$ assumed) | Med |
 | 13 | Added / swapped | Crankset + 54T ring | Juin | 480-600 | 350-600 | Low |
 | 14 | Added / swapped | Bottom bracket | Juin BSA24 ceramic | 80-110 | 150-250 | Low |
 | 15 | Added / swapped | Rear derailleur | SRAM Force AXS (owner physically checked, 23 Nov) | 255-305 | 650-850 | Med |

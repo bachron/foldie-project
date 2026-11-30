@@ -7,7 +7,7 @@
 ## A. Rotors already in the two lists
 | # | Rotor | Mount | Weight (g) | Price | Bike | Note |
 |---|---|---|---|---|---|---|
-| 1 | Current G Line rotors: Juin RT01 (confirmed by owner, 30 Nov) | CL | 101 claimed (some sellers 105-107) | 110 (owner, 30 Nov; S$ assumed, each or pair not stated) | G Line | Row 12 of the G Line parts list |
+| 1 | Current G Line rotors: Juin RT01 (confirmed by owner, 30 Nov) | CL | 101 claimed (some sellers 105-107) | S$110 each, S$220 pair (owner, 30 Nov; S$ assumed) | G Line | Row 12 of the G Line parts list |
 | 2 | Carbon-Ti X-Rotor SteelCarbon 3 | 6-bolt | 80 each | EUR 185 incl. 22% VAT (Carbon-Ti) | G Line | Published |
 | 3 | Carbon-Ti X-Rotor SteelCarbon 3 | CL | 98 claimed, 96.4 measured | EUR 220 incl. VAT; US$164-296 elsewhere | T20 | See shop list below |
 | 4 | Carbon-Ti X-Rotor SteelCarbon 2 | 6-bolt (likely) | ~80-85 (est., unconfirmed) | discontinued | G Line | Not on Carbon-Ti's site |
